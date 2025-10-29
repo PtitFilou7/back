@@ -11,7 +11,7 @@ const sampleEmployee = {
   },
   email: "charlie.thompson@example.com",
   picture: {
-    medium: "http://localhost:3310/api/employees",
+    medium: "https://randomuser.me/api/portraits/med/men/40.jpg",
   },
 };
 
